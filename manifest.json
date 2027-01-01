@@ -1,0 +1,19 @@
+{
+  "name": "AltScore - NBA & NHL",
+  "short_name": "AltScore",
+  "description": "Live NBA, WNBA, NHL & EPL scores, court/rink animations and alerts",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "icons": [
+    {
+      "src": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/nba.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
